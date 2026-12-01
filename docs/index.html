@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INDY-1 RL Director for Left 4 Dead 2 | Reed Tumlin</title>
+<meta name="description" content="AI 7993 Capstone, Fall 2026. A reinforcement learning agent that replaces the pacing decisions of Left 4 Dead 2's AI Director, trained and tested in the real game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #111111;
+    --panel: #1b1b1a;
+    --panel-2: #232321;
+    --line: #34332f;
+    --text: #ece9e2;
+    --text-2: #b9b6ad;
+    --muted: #8d8a82;
+    --yellow: #f2b705;
+    --red: #d3261e;
+    --head: "Oswald", Impact, "Arial Narrow", sans-serif;
+    --body: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: radial-gradient(ellipse at 50% 35%, #202020 0%, var(--bg) 65%) fixed, var(--bg);
+    color: var(--text);
+    font: 15px/1.45 var(--body);
+    min-height: 100vh;
+    font-synthesis: none;
+  }
+  a { color: inherit; }
+  .page {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: clamp(14px, 2.2vh, 28px) 24px clamp(10px, 1.6vh, 20px);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(12px, 2vh, 22px);
+  }
+
+  /* Header */
+  header { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px;
+           border-bottom: 2px solid var(--line); padding-bottom: clamp(10px, 1.6vh, 16px); }
+  .id { display: inline-block; font: 600 14px/1 var(--head); letter-spacing: .12em; color: #111;
+        background: var(--yellow); padding: 6px 10px 5px; border-radius: 3px; }
+  h1 { font: 600 clamp(28px, 4.4vh, 44px)/1.05 var(--head); margin: 10px 0 4px; letter-spacing: .01em; }
+  h1 .four { color: var(--red); }
+  .tagline { color: var(--text-2); margin: 0; font-size: clamp(14px, 1.9vh, 17px); }
+  .course { text-align: right; color: var(--text-2); font-size: 14px; white-space: nowrap; }
+  .course strong { display: block; color: var(--text); font: 500 20px/1.2 var(--head); letter-spacing: .03em; }
+
+  /* Main grid */
+  main { display: grid; grid-template-columns: 250px 1fr 330px; gap: clamp(14px, 2vh, 22px); align-items: start; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+          padding: clamp(14px, 2vh, 20px); }
+  h2 { font: 500 15px/1 var(--head); letter-spacing: .1em; text-transform: uppercase; color: var(--yellow);
+       margin: 0 0 clamp(8px, 1.3vh, 12px); }
+
+  .bio { text-align: center; display: flex; flex-direction: column; align-items: center; }
+  .bio img { width: clamp(110px, 17vh, 150px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%;
+             border: 3px solid var(--line); }
+  .bio .name { font: 600 22px/1.1 var(--head); margin: 12px 0 2px; letter-spacing: .02em; }
+  .bio .role { color: var(--text-2); font-size: 14px; margin: 0 0 12px; }
+  .bio dl { margin: 0; width: 100%; text-align: left; font-size: 13.5px; border-top: 1px solid var(--line); padding-top: 10px; }
+  .bio dt { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .bio dd { margin: 0; }
+
+  .about p { margin: 0 0 10px; color: var(--text-2); }
+  .about p strong { color: var(--text); font-weight: 600; }
+  .result { margin-top: clamp(6px, 1vh, 10px); background: #fcfcfb; border-radius: 6px; padding: 6px; }
+  .result img { display: block; width: 100%; height: auto; max-height: 30vh; object-fit: contain; }
+  .result figcaption { color: #52514e; font-size: 12px; padding: 4px 4px 0; }
+
+  .links { display: flex; flex-direction: column; }
+  .primary { display: grid; gap: 10px; margin-bottom: clamp(12px, 2vh, 18px); }
+  .btn { display: flex; align-items: center; gap: 12px; text-decoration: none; border-radius: 6px;
+         padding: clamp(10px, 1.5vh, 13px) 14px; border: 1px solid var(--line); background: var(--panel-2);
+         transition: border-color .15s, background .15s; }
+  .btn:hover, .btn:focus-visible { border-color: var(--yellow); background: #2a2a27; outline: none; }
+  .btn svg { flex: none; width: 22px; height: 22px; }
+  .btn .label { font: 500 17px/1.15 var(--head); letter-spacing: .03em; }
+  .btn .sub { display: block; font: 12.5px/1.3 var(--body); color: var(--muted); letter-spacing: 0; }
+  .btn.report { background: var(--yellow); color: #111; border-color: var(--yellow); }
+  .btn.report .sub { color: #3b3420; }
+  .btn.report:hover, .btn.report:focus-visible { background: #ffc61a; }
+  .docs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; font-size: 14px; }
+  .docs a { display: flex; align-items: center; gap: 6px; text-decoration: none; color: var(--text-2); padding: 3px 0; }
+  .docs a::before { content: "PDF"; font: 600 9.5px/1 var(--body); color: var(--red); border: 1px solid var(--red);
+                    border-radius: 2px; padding: 2px 3px; letter-spacing: .04em; }
+  .docs a:hover, .docs a:focus-visible { color: var(--text); text-decoration: underline; outline: none; }
+
+  footer { color: var(--muted); font-size: 12.5px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+  @media (max-width: 1020px) {
+    main { grid-template-columns: 1fr 1fr; }
+    .about { grid-column: 1 / -1; grid-row: 2; }
+  }
+  @media (max-width: 680px) {
+    header { flex-direction: column; align-items: flex-start; }
+    .course { text-align: left; }
+    main { grid-template-columns: 1fr; }
+    .about { grid-row: auto; }
+    .page { padding-left: 16px; padding-right: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <span class="id">PROJECT INDY-1</span>
+      <h1>RL Director for Left <span class="four">4</span> Dead 2</h1>
+      <p class="tagline">Replacing the game's AI Director with a reinforcement learning agent, trained and tested in the real game</p>
+    </div>
+    <div class="course"><strong>AI 7993 Capstone</strong>Fall 2026</div>
+  </header>
+
+  <main>
+    <section class="card bio" aria-label="Team">
+      <h2>Team</h2>
+      <img src="img/reed-tumlin.jpg" alt="Photo of Reed Tumlin" width="150" height="150">
+      <p class="name">Reed Tumlin</p>
+      <p class="role">Developer and project lead</p>
+      <dl>
+        <dt>Faculty advisor</dt><dd>Dr. Arthur Choi</dd>
+        <dt>Built with</dt><dd>Python, Stable-Baselines3 (MaskablePPO), SourceMod, L4D2 dedicated server</dd>
+      </dl>
+    </section>
+
+    <section class="card about" aria-label="About the project">
+      <h2>About the project</h2>
+      <p>Left 4 Dead 2's AI Director decides when and how many zombies attack the players. I replaced its pacing decisions with a <strong>reinforcement learning agent</strong> that makes a new decision every 5 seconds: how many special infected and common zombies to allow, and whether to send a horde, a Witch or a Tank.</p>
+      <p>The agent is rewarded for keeping the game's intensity in a target range, <strong>challenging without overwhelming</strong> the survivors. It was trained for about 40,000 decisions on a dedicated server running at 8x speed with four bot survivors, then compared against the stock Director.</p>
+      <figure class="result">
+        <img src="img/results.png" alt="Bar charts comparing the share of each run spent in the target intensity range for the stock Director, the RL Director and a random policy">
+        <figcaption>Evaluation on c2m1_highway: share of each run in each intensity zone (mean with 95% confidence interval).</figcaption>
+      </figure>
+    </section>
+
+    <section class="card links" aria-label="Project links">
+      <h2>Final deliverables</h2>
+      <div class="primary">
+        <a class="btn report" href="files/INDY-1-RLDirector-FinalReport.pdf">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+          <span><span class="label">Final Report</span><span class="sub">PDF</span></span>
+        </a>
+        <!-- TODO: replace href with the YouTube link once the video is uploaded -->
+        <a class="btn" href="https://www.youtube.com/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg>
+          <span><span class="label">Presentation Video</span><span class="sub">Narrated walkthrough and demo on YouTube</span></span>
+        </a>
+        <a class="btn" href="https://github.com/reedtumlin/L4D2-AI-Director-Mod---Reinforcement-Learning" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+          <span><span class="label">Source Code</span><span class="sub">GitHub repository with setup guide</span></span>
+        </a>
+      </div>
+      <h2>Project documents</h2>
+      <ul class="docs">
+        <li><a href="files/INDY-1-FinalPresentation.pdf">Final presentation</a></li>
+        <li><a href="files/INDY-1-PrototypePresentation.pdf">Prototype presentation</a></li>
+        <li><a href="files/INDY-1-ProjectPlan.pdf">Project plan</a></li>
+        <li><a href="files/INDY-1-GanttChart.pdf">Gantt chart</a></li>
+        <li><a href="files/INDY-1-SRS.pdf">Requirements (SRS)</a></li>
+        <li><a href="files/INDY-1-SDD.pdf">Design (SDD)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <span>Reed Tumlin, AI 7993 Capstone, Fall 2026</span>
+    <span>Left 4 Dead 2 is a trademark of Valve Corporation. This is a student research project and is not affiliated with Valve.</span>
+  </footer>
+</div>
+</body>
+</html>
