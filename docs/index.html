@@ -135,7 +135,7 @@
     <section class="card about" aria-label="About the project">
       <h2>About the project</h2>
       <p>Left 4 Dead 2's AI Director decides when and how many zombies attack the players. I replaced its pacing decisions with a <strong>reinforcement learning agent</strong> that makes a new decision every 5 seconds: how many special infected and common zombies to allow, and whether to send a horde, a Witch or a Tank.</p>
-      <p>The agent is rewarded for keeping the game's intensity in a target range, <strong>challenging without overwhelming</strong> the survivors. It was trained for about 40,000 decisions on a dedicated server running at 8x speed with four bot survivors, then compared against the stock Director.</p>
+      <p>The agent is rewarded for keeping the game's intensity in a target range, <strong>challenging without overwhelming</strong> the survivors. It was trained for about 40,000 decisions on a dedicated server running at 8x speed with four bot survivors, then compared against the stock Director. In a 90-run evaluation it kept the game in the target range <strong>72% of the time, against 47%</strong> for the stock Director.</p>
       <figure class="result">
         <img src="img/results.png" alt="Bar charts comparing the share of each run spent in the target intensity range for the stock Director, the RL Director and a random policy">
         <figcaption>Evaluation on c2m1_highway: share of each run in each intensity zone (mean with 95% confidence interval).</figcaption>

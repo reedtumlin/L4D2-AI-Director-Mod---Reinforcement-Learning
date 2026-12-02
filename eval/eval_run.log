@@ -1,0 +1,811 @@
+[Eval] Loaded C:\Users\Reed Tumlin\Documents\School And Work\2026\AI Capstone LFD2 Project\Modding\L4D2-AI-Director-Mod---Reinforcement-Learning\models\ppo_director_latest.zip (40448 training steps)
+[Eval] Target 30 per condition; already done: none
+[Launch] Starting server window on c2m1_highway...
+[Env] Waiting for state file to be created...
+[Env] Server up.
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 13.2s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 79, 'damage': 58.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.26285453003832754, 'in_band_frac': 0.6582278481012658, 'over_frac': 0.0, 'under_frac': 0.34177215189873417, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 395.0}
+[Eval] vanilla ep   1/30 | in-band 66% mean I 0.26 | dmg 58 incaps 0 deaths 0 | completed | 1 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] Currently 3 survivors. Waiting...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 670 (start 72) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 11.0s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 88, 'damage': 343.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.36099405916792127, 'in_band_frac': 0.6704545454545454, 'over_frac': 0.06818181818181818, 'under_frac': 0.26136363636363635, 'invalid_events': 0, 'events_none': 0, 'events_horde': 6, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 441.0}
+[Eval] rl      ep   1/30 | in-band 67% mean I 0.36 | dmg 343 incaps 0 deaths 0 | completed | 2 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 68, 'damage': 47.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2801555120203879, 'in_band_frac': 0.5294117647058824, 'over_frac': 0.0, 'under_frac': 0.47058823529411764, 'invalid_events': 0, 'events_none': 0, 'events_horde': 9, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 340.0}
+[Eval] random  ep   1/30 | in-band 53% mean I 0.28 | dmg 47 incaps 0 deaths 0 | completed | 3 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 81, 'damage': 70.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.22639359504766174, 'in_band_frac': 0.2716049382716049, 'over_frac': 0.0, 'under_frac': 0.7283950617283951, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 405.0}
+[Eval] vanilla ep   2/30 | in-band 27% mean I 0.23 | dmg 70 incaps 0 deaths 0 | completed | 4 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 82, 'damage': 68.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2629215500046784, 'in_band_frac': 0.5487804878048781, 'over_frac': 0.0, 'under_frac': 0.45121951219512196, 'invalid_events': 0, 'events_none': 0, 'events_horde': 1, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9902, 'game_seconds': 411.0}
+[Eval] rl      ep   2/30 | in-band 55% mean I 0.26 | dmg 68 incaps 0 deaths 0 | completed | 5 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 10.2s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 86, 'damage': 264.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.31341833649983636, 'in_band_frac': 0.5930232558139535, 'over_frac': 0.046511627906976744, 'under_frac': 0.36046511627906974, 'invalid_events': 0, 'events_none': 0, 'events_horde': 11, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 430.0}
+[Eval] random  ep   2/30 | in-band 59% mean I 0.31 | dmg 264 incaps 0 deaths 0 | completed | 6 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 73, 'damage': 53.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.224919829069094, 'in_band_frac': 0.3150684931506849, 'over_frac': 0.0, 'under_frac': 0.684931506849315, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 365.0}
+[Eval] vanilla ep   3/30 | in-band 32% mean I 0.22 | dmg 53 incaps 0 deaths 0 | completed | 7 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 92, 'damage': 169.0, 'incaps': 1, 'deaths': 1, 'mean_intensity': 0.36088565091620894, 'in_band_frac': 0.6956521739130435, 'over_frac': 0.05434782608695652, 'under_frac': 0.25, 'invalid_events': 0, 'events_none': 0, 'events_horde': 3, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 460.0}
+[Eval] rl      ep   3/30 | in-band 70% mean I 0.36 | dmg 169 incaps 1 deaths 1 | completed | 8 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] Currently 3 survivors. Waiting...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 991 (start 401) pos 9620 8475 -536
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 11.0s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 83, 'damage': 86.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2551242980613901, 'in_band_frac': 0.5060240963855421, 'over_frac': 0.0, 'under_frac': 0.4939759036144578, 'invalid_events': 0, 'events_none': 0, 'events_horde': 11, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9969, 'game_seconds': 415.0}
+[Eval] random  ep   3/30 | in-band 51% mean I 0.26 | dmg 86 incaps 0 deaths 0 | completed | 9 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.8s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 72, 'damage': 33.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.23604611176561707, 'in_band_frac': 0.4722222222222222, 'over_frac': 0.0, 'under_frac': 0.5277777777777778, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 360.0}
+[Eval] vanilla ep   4/30 | in-band 47% mean I 0.24 | dmg 33 incaps 0 deaths 0 | completed | 10 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 130, 'damage': 624.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.4317395376000574, 'in_band_frac': 0.7615384615384615, 'over_frac': 0.11538461538461539, 'under_frac': 0.12307692307692308, 'invalid_events': 0, 'events_none': 0, 'events_horde': 12, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9901, 'game_seconds': 651.0}
+[Eval] rl      ep   4/30 | in-band 76% mean I 0.43 | dmg 624 incaps 1 deaths 0 | completed | 12 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 90, 'damage': 266.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.2688273679842774, 'in_band_frac': 0.5888888888888889, 'over_frac': 0.0, 'under_frac': 0.4111111111111111, 'invalid_events': 0, 'events_none': 0, 'events_horde': 12, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 450.0}
+[Eval] random  ep   4/30 | in-band 59% mean I 0.27 | dmg 266 incaps 1 deaths 0 | completed | 13 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 77, 'damage': 212.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.310052083170638, 'in_band_frac': 0.5194805194805194, 'over_frac': 0.05194805194805195, 'under_frac': 0.42857142857142855, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9901, 'game_seconds': 386.0}
+[Eval] vanilla ep   5/30 | in-band 52% mean I 0.31 | dmg 212 incaps 1 deaths 0 | completed | 14 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 77, 'damage': 174.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.3914682761808429, 'in_band_frac': 0.7142857142857143, 'over_frac': 0.1038961038961039, 'under_frac': 0.18181818181818182, 'invalid_events': 0, 'events_none': 0, 'events_horde': 4, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 385.0}
+[Eval] rl      ep   5/30 | in-band 71% mean I 0.39 | dmg 174 incaps 0 deaths 0 | completed | 15 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 77, 'damage': 53.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.24730712614259634, 'in_band_frac': 0.33766233766233766, 'over_frac': 0.0, 'under_frac': 0.6623376623376623, 'invalid_events': 0, 'events_none': 0, 'events_horde': 10, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 388.0}
+[Eval] random  ep   5/30 | in-band 34% mean I 0.25 | dmg 53 incaps 0 deaths 0 | completed | 16 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] Currently 3 survivors. Waiting...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 991 (start 401) pos 9620 8475 -536
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 11.0s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 74, 'damage': 15.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.24250506294485927, 'in_band_frac': 0.5540540540540541, 'over_frac': 0.0, 'under_frac': 0.44594594594594594, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 370.0}
+[Eval] vanilla ep   6/30 | in-band 55% mean I 0.24 | dmg 15 incaps 0 deaths 0 | completed | 17 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 83, 'damage': 182.0, 'incaps': 1, 'deaths': 1, 'mean_intensity': 0.4425285203903264, 'in_band_frac': 0.6506024096385542, 'over_frac': 0.2289156626506024, 'under_frac': 0.12048192771084337, 'invalid_events': 0, 'events_none': 0, 'events_horde': 8, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9901, 'game_seconds': 416.0}
+[Eval] rl      ep   6/30 | in-band 65% mean I 0.44 | dmg 182 incaps 1 deaths 1 | completed | 18 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 79, 'damage': 60.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.21705559278182882, 'in_band_frac': 0.35443037974683544, 'over_frac': 0.0, 'under_frac': 0.6455696202531646, 'invalid_events': 0, 'events_none': 0, 'events_horde': 11, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 396.0}
+[Eval] random  ep   6/30 | in-band 35% mean I 0.22 | dmg 60 incaps 0 deaths 0 | completed | 19 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 65, 'damage': 61.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.22831938917054934, 'in_band_frac': 0.4307692307692308, 'over_frac': 0.0, 'under_frac': 0.5692307692307692, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 326.0}
+[Eval] vanilla ep   7/30 | in-band 43% mean I 0.23 | dmg 61 incaps 0 deaths 0 | completed | 20 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 88, 'damage': 217.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.3573253411206864, 'in_band_frac': 0.7386363636363636, 'over_frac': 0.06818181818181818, 'under_frac': 0.19318181818181818, 'invalid_events': 0, 'events_none': 0, 'events_horde': 4, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9902, 'game_seconds': 440.0}
+[Eval] rl      ep   7/30 | in-band 74% mean I 0.36 | dmg 217 incaps 1 deaths 0 | completed | 21 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 102, 'damage': 307.0, 'incaps': 1, 'deaths': 1, 'mean_intensity': 0.29964888348449464, 'in_band_frac': 0.5, 'over_frac': 0.058823529411764705, 'under_frac': 0.4411764705882353, 'invalid_events': 0, 'events_none': 0, 'events_horde': 13, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 511.99999999999994}
+[Eval] random  ep   7/30 | in-band 50% mean I 0.30 | dmg 307 incaps 1 deaths 1 | completed | 22 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 71, 'damage': 57.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.23875110444502454, 'in_band_frac': 0.323943661971831, 'over_frac': 0.0, 'under_frac': 0.676056338028169, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 356.0}
+[Eval] vanilla ep   8/30 | in-band 32% mean I 0.24 | dmg 57 incaps 0 deaths 0 | completed | 23 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 89, 'damage': 283.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.38834851654307945, 'in_band_frac': 0.7415730337078652, 'over_frac': 0.07865168539325842, 'under_frac': 0.1797752808988764, 'invalid_events': 0, 'events_none': 0, 'events_horde': 3, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 445.0}
+[Eval] rl      ep   8/30 | in-band 74% mean I 0.39 | dmg 283 incaps 1 deaths 0 | completed | 24 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 77, 'damage': 112.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.28120146036120225, 'in_band_frac': 0.5584415584415584, 'over_frac': 0.0, 'under_frac': 0.44155844155844154, 'invalid_events': 0, 'events_none': 0, 'events_horde': 10, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9901, 'game_seconds': 386.0}
+[Eval] random  ep   8/30 | in-band 56% mean I 0.28 | dmg 112 incaps 0 deaths 0 | completed | 25 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 68, 'damage': 109.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.22647155998239768, 'in_band_frac': 0.3088235294117647, 'over_frac': 0.014705882352941176, 'under_frac': 0.6764705882352942, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 341.0}
+[Eval] vanilla ep   9/30 | in-band 31% mean I 0.23 | dmg 109 incaps 1 deaths 0 | completed | 26 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.6s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 105, 'damage': 531.0, 'incaps': 3, 'deaths': 2, 'mean_intensity': 0.42198742563378616, 'in_band_frac': 0.7714285714285715, 'over_frac': 0.12380952380952381, 'under_frac': 0.10476190476190476, 'invalid_events': 0, 'events_none': 0, 'events_horde': 7, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 3, 'progress_end': 1.0, 'game_seconds': 528.0}
+[Eval] rl      ep   9/30 | in-band 77% mean I 0.42 | dmg 531 incaps 3 deaths 2 | completed | 27 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 73, 'damage': 179.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2979718027798002, 'in_band_frac': 0.5616438356164384, 'over_frac': 0.0410958904109589, 'under_frac': 0.3972602739726027, 'invalid_events': 0, 'events_none': 0, 'events_horde': 9, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 366.0}
+[Eval] random  ep   9/30 | in-band 56% mean I 0.30 | dmg 179 incaps 0 deaths 0 | completed | 28 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.3s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 83, 'damage': 145.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.2446136281806347, 'in_band_frac': 0.26506024096385544, 'over_frac': 0.060240963855421686, 'under_frac': 0.6746987951807228, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 416.0}
+[Eval] vanilla ep  10/30 | in-band 27% mean I 0.24 | dmg 145 incaps 1 deaths 0 | completed | 29 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.6s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 101, 'damage': 287.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.3742830683475091, 'in_band_frac': 0.7326732673267327, 'over_frac': 0.06930693069306931, 'under_frac': 0.19801980198019803, 'invalid_events': 0, 'events_none': 0, 'events_horde': 6, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 505.0}
+[Eval] rl      ep  10/30 | in-band 73% mean I 0.37 | dmg 287 incaps 1 deaths 0 | completed | 30 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 85, 'damage': 271.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.2987492852411645, 'in_band_frac': 0.43529411764705883, 'over_frac': 0.08235294117647059, 'under_frac': 0.4823529411764706, 'invalid_events': 0, 'events_none': 0, 'events_horde': 11, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 425.0}
+[Eval] random  ep  10/30 | in-band 44% mean I 0.30 | dmg 271 incaps 1 deaths 0 | completed | 31 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 78, 'damage': 207.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2705876791970124, 'in_band_frac': 0.5641025641025641, 'over_frac': 0.0, 'under_frac': 0.4358974358974359, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9902, 'game_seconds': 390.0}
+[Eval] vanilla ep  11/30 | in-band 56% mean I 0.27 | dmg 207 incaps 0 deaths 0 | completed | 32 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 110, 'damage': 454.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.34411471603526456, 'in_band_frac': 0.6727272727272727, 'over_frac': 0.08181818181818182, 'under_frac': 0.24545454545454545, 'invalid_events': 0, 'events_none': 0, 'events_horde': 5, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 550.0}
+[Eval] rl      ep  11/30 | in-band 67% mean I 0.34 | dmg 454 incaps 1 deaths 0 | completed | 33 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 101, 'damage': 164.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.3053804629856402, 'in_band_frac': 0.693069306930693, 'over_frac': 0.0, 'under_frac': 0.3069306930693069, 'invalid_events': 0, 'events_none': 0, 'events_horde': 13, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 505.0}
+[Eval] random  ep  11/30 | in-band 69% mean I 0.31 | dmg 164 incaps 0 deaths 0 | completed | 35 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 74, 'damage': 29.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.25228283914389554, 'in_band_frac': 0.44594594594594594, 'over_frac': 0.0, 'under_frac': 0.5540540540540541, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 371.0}
+[Eval] vanilla ep  12/30 | in-band 45% mean I 0.25 | dmg 29 incaps 0 deaths 0 | completed | 36 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 73, 'damage': 100.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.36432139299775035, 'in_band_frac': 0.8493150684931506, 'over_frac': 0.0, 'under_frac': 0.1506849315068493, 'invalid_events': 0, 'events_none': 0, 'events_horde': 2, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 366.0}
+[Eval] rl      ep  12/30 | in-band 85% mean I 0.36 | dmg 100 incaps 0 deaths 0 | completed | 37 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.6s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 103, 'damage': 328.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.3895559081151227, 'in_band_frac': 0.6893203883495146, 'over_frac': 0.10679611650485436, 'under_frac': 0.20388349514563106, 'invalid_events': 0, 'events_none': 0, 'events_horde': 14, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 515.0}
+[Eval] random  ep  12/30 | in-band 69% mean I 0.39 | dmg 328 incaps 0 deaths 0 | completed | 38 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 66, 'damage': 186.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.3000742019415315, 'in_band_frac': 0.5909090909090909, 'over_frac': 0.015151515151515152, 'under_frac': 0.3939393939393939, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 331.0}
+[Eval] vanilla ep  13/30 | in-band 59% mean I 0.30 | dmg 186 incaps 0 deaths 0 | completed | 39 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 101, 'damage': 202.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.31905421784410326, 'in_band_frac': 0.6138613861386139, 'over_frac': 0.0594059405940594, 'under_frac': 0.32673267326732675, 'invalid_events': 0, 'events_none': 0, 'events_horde': 6, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9901, 'game_seconds': 505.0}
+[Eval] rl      ep  13/30 | in-band 61% mean I 0.32 | dmg 202 incaps 0 deaths 0 | completed | 40 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 115, 'damage': 537.0, 'incaps': 2, 'deaths': 0, 'mean_intensity': 0.32249881014256, 'in_band_frac': 0.6434782608695652, 'over_frac': 0.043478260869565216, 'under_frac': 0.3130434782608696, 'invalid_events': 0, 'events_none': 0, 'events_horde': 15, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 575.0}
+[Eval] random  ep  13/30 | in-band 64% mean I 0.32 | dmg 537 incaps 2 deaths 0 | completed | 41 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.8s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 68, 'damage': 130.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.29950847139899833, 'in_band_frac': 0.4852941176470588, 'over_frac': 0.07352941176470588, 'under_frac': 0.4411764705882353, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9902, 'game_seconds': 340.0}
+[Eval] vanilla ep  14/30 | in-band 49% mean I 0.30 | dmg 130 incaps 0 deaths 0 | completed | 42 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 108, 'damage': 499.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.42100001839611967, 'in_band_frac': 0.7314814814814815, 'over_frac': 0.12037037037037036, 'under_frac': 0.14814814814814814, 'invalid_events': 0, 'events_none': 0, 'events_horde': 12, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9969, 'game_seconds': 540.0}
+[Eval] rl      ep  14/30 | in-band 73% mean I 0.42 | dmg 499 incaps 1 deaths 0 | completed | 43 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] Currently 3 survivors. Waiting...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 670 (start 72) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 11.0s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 89, 'damage': 157.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.30710990220957896, 'in_band_frac': 0.7191011235955056, 'over_frac': 0.0, 'under_frac': 0.2808988764044944, 'invalid_events': 0, 'events_none': 0, 'events_horde': 12, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9902, 'game_seconds': 445.0}
+[Eval] random  ep  14/30 | in-band 72% mean I 0.31 | dmg 157 incaps 0 deaths 0 | completed | 44 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.6s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 80, 'damage': 128.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.26640256023351344, 'in_band_frac': 0.375, 'over_frac': 0.0375, 'under_frac': 0.5875, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 401.0}
+[Eval] vanilla ep  15/30 | in-band 38% mean I 0.27 | dmg 128 incaps 1 deaths 0 | completed | 46 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.6s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 92, 'damage': 178.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.3728381693688748, 'in_band_frac': 0.8913043478260869, 'over_frac': 0.03260869565217391, 'under_frac': 0.07608695652173914, 'invalid_events': 0, 'events_none': 0, 'events_horde': 3, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 461.0}
+[Eval] rl      ep  15/30 | in-band 89% mean I 0.37 | dmg 178 incaps 0 deaths 0 | completed | 47 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 81, 'damage': 252.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2976193800465082, 'in_band_frac': 0.5555555555555556, 'over_frac': 0.06172839506172839, 'under_frac': 0.38271604938271603, 'invalid_events': 0, 'events_none': 0, 'events_horde': 10, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 405.0}
+[Eval] random  ep  15/30 | in-band 56% mean I 0.30 | dmg 252 incaps 0 deaths 0 | completed | 48 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 93, 'damage': 235.0, 'incaps': 2, 'deaths': 0, 'mean_intensity': 0.28068752626787075, 'in_band_frac': 0.43010752688172044, 'over_frac': 0.06451612903225806, 'under_frac': 0.5053763440860215, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 465.0}
+[Eval] vanilla ep  16/30 | in-band 43% mean I 0.28 | dmg 235 incaps 2 deaths 0 | completed | 49 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 92, 'damage': 390.0, 'incaps': 2, 'deaths': 0, 'mean_intensity': 0.37292629350303247, 'in_band_frac': 0.7608695652173914, 'over_frac': 0.05434782608695652, 'under_frac': 0.18478260869565216, 'invalid_events': 0, 'events_none': 0, 'events_horde': 2, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 461.0}
+[Eval] rl      ep  16/30 | in-band 76% mean I 0.37 | dmg 390 incaps 2 deaths 0 | completed | 50 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 104, 'damage': 324.0, 'incaps': 1, 'deaths': 1, 'mean_intensity': 0.3731185915856704, 'in_band_frac': 0.6826923076923077, 'over_frac': 0.09615384615384616, 'under_frac': 0.22115384615384615, 'invalid_events': 0, 'events_none': 0, 'events_horde': 13, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 520.0}
+[Eval] random  ep  16/30 | in-band 68% mean I 0.37 | dmg 324 incaps 1 deaths 1 | completed | 51 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 72, 'damage': 255.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.2925542160989943, 'in_band_frac': 0.4861111111111111, 'over_frac': 0.06944444444444445, 'under_frac': 0.4444444444444444, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 360.0}
+[Eval] vanilla ep  17/30 | in-band 49% mean I 0.29 | dmg 255 incaps 1 deaths 0 | completed | 52 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 125, 'damage': 551.0, 'incaps': 2, 'deaths': 2, 'mean_intensity': 0.42975438650803377, 'in_band_frac': 0.624, 'over_frac': 0.208, 'under_frac': 0.168, 'invalid_events': 0, 'events_none': 0, 'events_horde': 14, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 626.0}
+[Eval] rl      ep  17/30 | in-band 62% mean I 0.43 | dmg 551 incaps 2 deaths 2 | completed | 53 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 79, 'damage': 109.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.24493325823461143, 'in_band_frac': 0.25316455696202533, 'over_frac': 0.0759493670886076, 'under_frac': 0.6708860759493671, 'invalid_events': 0, 'events_none': 0, 'events_horde': 11, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9901, 'game_seconds': 395.0}
+[Eval] random  ep  17/30 | in-band 25% mean I 0.24 | dmg 109 incaps 0 deaths 0 | completed | 54 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 73, 'damage': 229.0, 'incaps': 1, 'deaths': 1, 'mean_intensity': 0.3431922968141785, 'in_band_frac': 0.6027397260273972, 'over_frac': 0.1095890410958904, 'under_frac': 0.2876712328767123, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 3, 'progress_end': 0.997, 'game_seconds': 365.0}
+[Eval] vanilla ep  18/30 | in-band 60% mean I 0.34 | dmg 229 incaps 1 deaths 1 | completed | 55 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 86, 'damage': 227.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.3143468585317166, 'in_band_frac': 0.6395348837209303, 'over_frac': 0.011627906976744186, 'under_frac': 0.3488372093023256, 'invalid_events': 0, 'events_none': 0, 'events_horde': 2, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 430.0}
+[Eval] rl      ep  18/30 | in-band 64% mean I 0.31 | dmg 227 incaps 1 deaths 0 | completed | 56 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.9s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 87, 'damage': 200.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.29314805847470443, 'in_band_frac': 0.5402298850574713, 'over_frac': 0.0, 'under_frac': 0.45977011494252873, 'invalid_events': 0, 'events_none': 0, 'events_horde': 12, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 436.0}
+[Eval] random  ep  18/30 | in-band 54% mean I 0.29 | dmg 200 incaps 0 deaths 0 | completed | 58 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 73, 'damage': 166.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.3090848629941873, 'in_band_frac': 0.6301369863013698, 'over_frac': 0.0273972602739726, 'under_frac': 0.3424657534246575, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 365.0}
+[Eval] vanilla ep  19/30 | in-band 63% mean I 0.31 | dmg 166 incaps 0 deaths 0 | completed | 59 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 91, 'damage': 245.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.39431881353512166, 'in_band_frac': 0.7912087912087912, 'over_frac': 0.0989010989010989, 'under_frac': 0.10989010989010989, 'invalid_events': 0, 'events_none': 0, 'events_horde': 3, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 455.0}
+[Eval] rl      ep  19/30 | in-band 79% mean I 0.39 | dmg 245 incaps 0 deaths 0 | completed | 60 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 91, 'damage': 368.0, 'incaps': 3, 'deaths': 1, 'mean_intensity': 0.3304894040975043, 'in_band_frac': 0.32967032967032966, 'over_frac': 0.15384615384615385, 'under_frac': 0.5164835164835165, 'invalid_events': 0, 'events_none': 0, 'events_horde': 11, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 3, 'progress_end': 0.997, 'game_seconds': 458.0}
+[Eval] random  ep  19/30 | in-band 33% mean I 0.33 | dmg 368 incaps 3 deaths 1 | completed | 61 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 85, 'damage': 165.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.27951466197392427, 'in_band_frac': 0.4117647058823529, 'over_frac': 0.047058823529411764, 'under_frac': 0.5411764705882353, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 425.0}
+[Eval] vanilla ep  20/30 | in-band 41% mean I 0.28 | dmg 165 incaps 1 deaths 0 | completed | 62 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 111, 'damage': 580.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.4482320405911879, 'in_band_frac': 0.7297297297297297, 'over_frac': 0.17117117117117117, 'under_frac': 0.0990990990990991, 'invalid_events': 0, 'events_none': 0, 'events_horde': 7, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 555.0}
+[Eval] rl      ep  20/30 | in-band 73% mean I 0.45 | dmg 580 incaps 1 deaths 0 | completed | 63 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 94, 'damage': 249.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.28819546233822513, 'in_band_frac': 0.5851063829787234, 'over_frac': 0.02127659574468085, 'under_frac': 0.39361702127659576, 'invalid_events': 0, 'events_none': 0, 'events_horde': 12, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 470.0}
+[Eval] random  ep  20/30 | in-band 59% mean I 0.29 | dmg 249 incaps 1 deaths 0 | completed | 64 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] Currently 3 survivors. Waiting...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 11.3s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 74, 'damage': 197.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.30695514435375015, 'in_band_frac': 0.5675675675675675, 'over_frac': 0.04054054054054054, 'under_frac': 0.3918918918918919, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 370.0}
+[Eval] vanilla ep  21/30 | in-band 57% mean I 0.31 | dmg 197 incaps 1 deaths 0 | completed | 65 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 94, 'damage': 320.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.38167985884834404, 'in_band_frac': 0.6702127659574468, 'over_frac': 0.09574468085106383, 'under_frac': 0.23404255319148937, 'invalid_events': 0, 'events_none': 0, 'events_horde': 5, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 471.0}
+[Eval] rl      ep  21/30 | in-band 67% mean I 0.38 | dmg 320 incaps 1 deaths 0 | completed | 67 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 101, 'damage': 219.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.3151362267220449, 'in_band_frac': 0.6534653465346535, 'over_frac': 0.039603960396039604, 'under_frac': 0.3069306930693069, 'invalid_events': 0, 'events_none': 0, 'events_horde': 13, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 508.99999999999994}
+[Eval] random  ep  21/30 | in-band 65% mean I 0.32 | dmg 219 incaps 0 deaths 0 | completed | 68 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 69, 'damage': 150.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.30251644565256036, 'in_band_frac': 0.5217391304347826, 'over_frac': 0.043478260869565216, 'under_frac': 0.43478260869565216, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 345.0}
+[Eval] vanilla ep  22/30 | in-band 52% mean I 0.30 | dmg 150 incaps 1 deaths 0 | completed | 69 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 97, 'damage': 466.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.4250521066994885, 'in_band_frac': 0.7938144329896907, 'over_frac': 0.12371134020618557, 'under_frac': 0.08247422680412371, 'invalid_events': 0, 'events_none': 0, 'events_horde': 5, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 486.0}
+[Eval] rl      ep  22/30 | in-band 79% mean I 0.43 | dmg 466 incaps 0 deaths 0 | completed | 70 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 109, 'damage': 84.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.23179817617192217, 'in_band_frac': 0.48623853211009177, 'over_frac': 0.0, 'under_frac': 0.5137614678899083, 'invalid_events': 0, 'events_none': 0, 'events_horde': 14, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 546.0}
+[Eval] random  ep  22/30 | in-band 49% mean I 0.23 | dmg 84 incaps 0 deaths 0 | completed | 71 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 71, 'damage': 75.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.29432272197438814, 'in_band_frac': 0.7605633802816901, 'over_frac': 0.0, 'under_frac': 0.23943661971830985, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 357.0}
+[Eval] vanilla ep  23/30 | in-band 76% mean I 0.29 | dmg 75 incaps 0 deaths 0 | completed | 72 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 93, 'damage': 326.0, 'incaps': 1, 'deaths': 1, 'mean_intensity': 0.38336905543090055, 'in_band_frac': 0.8172043010752689, 'over_frac': 0.043010752688172046, 'under_frac': 0.13978494623655913, 'invalid_events': 0, 'events_none': 0, 'events_horde': 5, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9902, 'game_seconds': 465.0}
+[Eval] rl      ep  23/30 | in-band 82% mean I 0.38 | dmg 326 incaps 1 deaths 1 | completed | 73 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 10.2s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 88, 'damage': 171.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.3230818659731756, 'in_band_frac': 0.5681818181818182, 'over_frac': 0.07954545454545454, 'under_frac': 0.3522727272727273, 'invalid_events': 0, 'events_none': 0, 'events_horde': 12, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9969, 'game_seconds': 440.0}
+[Eval] random  ep  23/30 | in-band 57% mean I 0.32 | dmg 171 incaps 0 deaths 0 | completed | 74 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 71, 'damage': 31.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.23013945766595892, 'in_band_frac': 0.28169014084507044, 'over_frac': 0.0, 'under_frac': 0.7183098591549296, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 356.0}
+[Eval] vanilla ep  24/30 | in-band 28% mean I 0.23 | dmg 31 incaps 0 deaths 0 | completed | 75 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 80, 'damage': 166.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.38390049376336083, 'in_band_frac': 0.75, 'over_frac': 0.0875, 'under_frac': 0.1625, 'invalid_events': 0, 'events_none': 0, 'events_horde': 2, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 401.0}
+[Eval] rl      ep  24/30 | in-band 75% mean I 0.38 | dmg 166 incaps 0 deaths 0 | completed | 76 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] Currently 3 survivors. Waiting...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 670 (start 72) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 12.2s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 105, 'damage': 366.0, 'incaps': 2, 'deaths': 1, 'mean_intensity': 0.3170604525228696, 'in_band_frac': 0.580952380952381, 'over_frac': 0.05714285714285714, 'under_frac': 0.3619047619047619, 'invalid_events': 0, 'events_none': 0, 'events_horde': 14, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 3, 'progress_end': 1.0, 'game_seconds': 528.0}
+[Eval] random  ep  24/30 | in-band 58% mean I 0.32 | dmg 366 incaps 2 deaths 1 | completed | 78 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 75, 'damage': 165.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.26857155101475744, 'in_band_frac': 0.49333333333333335, 'over_frac': 0.013333333333333334, 'under_frac': 0.49333333333333335, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 375.0}
+[Eval] vanilla ep  25/30 | in-band 49% mean I 0.27 | dmg 165 incaps 0 deaths 0 | completed | 79 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.8s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 127, 'damage': 116.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.317861379898218, 'in_band_frac': 0.7007874015748031, 'over_frac': 0.023622047244094488, 'under_frac': 0.2755905511811024, 'invalid_events': 0, 'events_none': 0, 'events_horde': 3, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 635.0}
+[Eval] rl      ep  25/30 | in-band 70% mean I 0.32 | dmg 116 incaps 0 deaths 0 | completed | 80 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 82, 'damage': 232.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.3160977586997502, 'in_band_frac': 0.6097560975609756, 'over_frac': 0.06097560975609756, 'under_frac': 0.32926829268292684, 'invalid_events': 0, 'events_none': 0, 'events_horde': 11, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9901, 'game_seconds': 410.0}
+[Eval] random  ep  25/30 | in-band 61% mean I 0.32 | dmg 232 incaps 1 deaths 0 | completed | 81 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 80, 'damage': 330.0, 'incaps': 2, 'deaths': 0, 'mean_intensity': 0.2886279598079642, 'in_band_frac': 0.4375, 'over_frac': 0.0625, 'under_frac': 0.5, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 400.0}
+[Eval] vanilla ep  26/30 | in-band 44% mean I 0.29 | dmg 330 incaps 2 deaths 0 | completed | 82 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 86, 'damage': 136.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.35738789917956076, 'in_band_frac': 0.7325581395348837, 'over_frac': 0.03488372093023256, 'under_frac': 0.23255813953488372, 'invalid_events': 0, 'events_none': 0, 'events_horde': 3, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 430.0}
+[Eval] rl      ep  26/30 | in-band 73% mean I 0.36 | dmg 136 incaps 0 deaths 0 | completed | 83 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 101, 'damage': 188.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2797179909142958, 'in_band_frac': 0.5445544554455446, 'over_frac': 0.009900990099009901, 'under_frac': 0.44554455445544555, 'invalid_events': 0, 'events_none': 0, 'events_horde': 13, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 507.0}
+[Eval] random  ep  26/30 | in-band 54% mean I 0.28 | dmg 188 incaps 0 deaths 0 | completed | 85 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 68, 'damage': 82.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2723360220304062, 'in_band_frac': 0.6470588235294118, 'over_frac': 0.0, 'under_frac': 0.35294117647058826, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 340.0}
+[Eval] vanilla ep  27/30 | in-band 65% mean I 0.27 | dmg 82 incaps 0 deaths 0 | completed | 86 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 131, 'damage': 539.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.40182843416966824, 'in_band_frac': 0.6870229007633588, 'over_frac': 0.15267175572519084, 'under_frac': 0.16030534351145037, 'invalid_events': 0, 'events_none': 0, 'events_horde': 13, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 655.0}
+[Eval] rl      ep  27/30 | in-band 69% mean I 0.40 | dmg 539 incaps 0 deaths 0 | completed | 87 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 93, 'damage': 303.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.36094550736947056, 'in_band_frac': 0.8064516129032258, 'over_frac': 0.043010752688172046, 'under_frac': 0.15053763440860216, 'invalid_events': 0, 'events_none': 0, 'events_horde': 12, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 465.0}
+[Eval] random  ep  27/30 | in-band 81% mean I 0.36 | dmg 303 incaps 0 deaths 0 | completed | 88 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] Episode over: COMPLETED | {'steps': 71, 'damage': 129.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.2622250545570416, 'in_band_frac': 0.30985915492957744, 'over_frac': 0.056338028169014086, 'under_frac': 0.6338028169014085, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9969, 'game_seconds': 359.0}
+[Eval] vanilla ep  28/30 | in-band 31% mean I 0.26 | dmg 129 incaps 1 deaths 0 | completed | 90 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] Currently 3 survivors. Waiting...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 670 (start 72) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 26.9s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 90, 'damage': 228.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.3677567176154103, 'in_band_frac': 0.8111111111111111, 'over_frac': 0.03333333333333333, 'under_frac': 0.15555555555555556, 'invalid_events': 0, 'events_none': 0, 'events_horde': 3, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 450.0}
+[Eval] rl      ep  28/30 | in-band 81% mean I 0.37 | dmg 228 incaps 0 deaths 0 | completed | 91 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] Currently 3 survivors. Waiting...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 670 (start 72) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 29.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 90, 'damage': 289.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.30713771236018944, 'in_band_frac': 0.6222222222222222, 'over_frac': 0.022222222222222223, 'under_frac': 0.35555555555555557, 'invalid_events': 0, 'events_none': 0, 'events_horde': 12, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 450.0}
+[Eval] random  ep  28/30 | in-band 62% mean I 0.31 | dmg 289 incaps 0 deaths 0 | completed | 93 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 12.4s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 88, 'damage': 46.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2579480033755369, 'in_band_frac': 0.45454545454545453, 'over_frac': 0.0, 'under_frac': 0.5454545454545454, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 441.0}
+[Eval] vanilla ep  29/30 | in-band 45% mean I 0.26 | dmg 46 incaps 0 deaths 0 | completed | 95 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 99, 'damage': 285.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.38708333500424685, 'in_band_frac': 0.797979797979798, 'over_frac': 0.050505050505050504, 'under_frac': 0.15151515151515152, 'invalid_events': 0, 'events_none': 0, 'events_horde': 5, 'events_witch': 2, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 495.0}
+[Eval] rl      ep  29/30 | in-band 80% mean I 0.39 | dmg 285 incaps 1 deaths 0 | completed | 96 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.9s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 84, 'damage': 84.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.22846711383938806, 'in_band_frac': 0.39285714285714285, 'over_frac': 0.0, 'under_frac': 0.6071428571428571, 'invalid_events': 0, 'events_none': 0, 'events_horde': 11, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9969, 'game_seconds': 420.0}
+[Eval] random  ep  29/30 | in-band 39% mean I 0.23 | dmg 84 incaps 0 deaths 0 | completed | 97 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 680 (start 82) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x (VANILLA Director)!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 71, 'damage': 87.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.25353814782980116, 'in_band_frac': 0.4788732394366197, 'over_frac': 0.014084507042253521, 'under_frac': 0.5070422535211268, 'invalid_events': 0, 'events_none': 0, 'events_horde': 0, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.997, 'game_seconds': 355.0}
+[Eval] vanilla ep  30/30 | in-band 48% mean I 0.25 | dmg 87 incaps 0 deaths 0 | completed | 98 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 597 (start 0) pos 9937 8625 -529
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 9.0s. Episode starting at 8x!
+[Env] Episode over: COMPLETED | {'steps': 86, 'damage': 104.0, 'incaps': 0, 'deaths': 0, 'mean_intensity': 0.2985467643429405, 'in_band_frac': 0.6162790697674418, 'over_frac': 0.011627906976744186, 'under_frac': 0.37209302325581395, 'invalid_events': 0, 'events_none': 0, 'events_horde': 1, 'events_witch': 1, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 1.0, 'game_seconds': 430.0}
+[Eval] rl      ep  30/30 | in-band 62% mean I 0.30 | dmg 104 incaps 0 deaths 0 | completed | 99 min elapsed
+[Env] Adding 4 survivor bots...
+[Env] 4 survivors present.
+[Env] [RL] moved 4 survivors to flow 621 (start 0) pos 10000 8637 -526
+[Env] Survivors left the saferoom; Director is active.
+[Env] Reset complete in 8.7s. Episode starting at 8x!
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] !! Bots stuck or server frozen; nudging L4B2 lead.
+[Env] Episode over: COMPLETED | {'steps': 101, 'damage': 205.0, 'incaps': 1, 'deaths': 0, 'mean_intensity': 0.2844793445639371, 'in_band_frac': 0.5445544554455446, 'over_frac': 0.0297029702970297, 'under_frac': 0.42574257425742573, 'invalid_events': 0, 'events_none': 0, 'events_horde': 13, 'events_witch': 0, 'events_tank': 0, 'completed': True, 'wiped': False, 'alive_end': 4, 'progress_end': 0.9942, 'game_seconds': 505.0}
+[Eval] random  ep  30/30 | in-band 54% mean I 0.28 | dmg 205 incaps 1 deaths 0 | completed | 100 min elapsed
+[Shutdown] Terminating server...
+metric                        vanilla (n=30)                   rl (n=30)               random (n=30)
+in_band_frac         0.470 [  0.426,  0.515]     0.724 [  0.697,  0.750]     0.549 [  0.505,  0.592]
+under_frac           0.503 [  0.456,  0.549]     0.196 [  0.165,  0.230]     0.413 [  0.368,  0.459]
+over_frac            0.027 [  0.017,  0.038]     0.080 [  0.060,  0.100]     0.038 [  0.024,  0.052]
+mean_intensity       0.269 [  0.258,  0.280]     0.376 [  0.360,  0.391]     0.296 [  0.282,  0.310]
+intensity_std        0.114 [  0.103,  0.127]     0.147 [  0.140,  0.154]     0.138 [  0.127,  0.149]
+damage             127.833 [100.598,157.468]   299.667 [244.767,358.101]   215.800 [177.965,256.334]
+incaps               0.467 [  0.267,  0.700]     0.667 [  0.400,  0.933]     0.467 [  0.200,  0.734]
+deaths               0.033 [  0.000,  0.100]     0.233 [  0.067,  0.467]     0.133 [  0.033,  0.267]
+completed            1.000 [  1.000,  1.000]     1.000 [  1.000,  1.000]     1.000 [  1.000,  1.000]
+wiped                0.000 [  0.000,  0.000]     0.000 [  0.000,  0.000]     0.000 [  0.000,  0.000]
+game_seconds       374.367 [363.132,386.534]   484.967 [459.332,513.235]   453.733 [433.533,474.400]
+mean_si              0.605 [  0.560,  0.650]     1.176 [  1.082,  1.273]     0.944 [  0.877,  1.005]
+mean_common         25.076 [ 24.347, 25.767]    32.024 [ 31.032, 33.029]    23.821 [ 23.174, 24.525]
+tank_frac            0.110 [  0.088,  0.133]     0.086 [  0.061,  0.114]     0.085 [  0.062,  0.109]
+tank_seen            0.867 [  0.733,  0.967]     0.700 [  0.533,  0.867]     0.733 [  0.567,  0.867]
+events_horde         0.000 [  0.000,  0.000]     5.167 [  4.033,  6.467]    11.833 [ 11.333, 12.367]
+events_witch         0.000 [  0.000,  0.000]     1.233 [  1.000,  1.467]     0.000 [  0.000,  0.000]
+events_tank          0.000 [  0.000,  0.000]     0.000 [  0.000,  0.000]     0.000 [  0.000,  0.000]
+
+Permutation-test p-values (difference in means):
+  rl_vs_vanilla/in_band_frac       p = 0.0001
+  rl_vs_vanilla/under_frac         p = 0.0001
+  rl_vs_vanilla/over_frac          p = 0.0001
+  rl_vs_vanilla/mean_intensity     p = 0.0001
+  rl_vs_vanilla/damage             p = 0.0001
+  rl_vs_vanilla/incaps             p = 0.3622
+  rl_vs_vanilla/deaths             p = 0.1331
+  rl_vs_random/in_band_frac        p = 0.0001
+  rl_vs_random/under_frac          p = 0.0001
+  rl_vs_random/over_frac           p = 0.0007
+  rl_vs_random/mean_intensity      p = 0.0001
+  rl_vs_random/damage              p = 0.0214
+  rl_vs_random/incaps              p = 0.4145
+  rl_vs_random/deaths              p = 0.5925
+
+Wrote C:\Users\Reed Tumlin\Documents\School And Work\2026\AI Capstone LFD2 Project\Modding\L4D2-AI-Director-Mod---Reinforcement-Learning\eval\summary.json and summary.txt

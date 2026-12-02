@@ -27,20 +27,38 @@ import director_logic as dl  # noqa: E402
 OUT = ROOT / "analysis" / "figures"
 
 # One fixed colour per entity, used in every figure (validated categorical slots 1-3).
-COLORS = {"rl": "#2a78d6", "vanilla": "#eb6834", "random": "#1baf7a"}
+# Light theme is for the report and website; dark theme (the same hues stepped for a dark
+# surface) is for the presentation slides. Dark files get a "_dark" suffix.
+THEMES = {
+    "light": dict(colors={"rl": "#2a78d6", "vanilla": "#eb6834", "random": "#1baf7a"},
+                  ink="#0b0b0b", ink2="#52514e", muted="#8a8984", grid="#e4e3df", surface="#fcfcfb", band="#ecebe7"),
+    "dark": dict(colors={"rl": "#3987e5", "vanilla": "#d95926", "random": "#199e70"},
+                 ink="#f0efec", ink2="#c3c2b7", muted="#8f8d85", grid="#3a3936", surface="#1f1f1f", band="#302f2c"),
+}
+COLORS = dict(THEMES["light"]["colors"])
 LABELS = {"rl": "RL Director", "vanilla": "Stock Director", "random": "Random policy"}
 ORDER = ("vanilla", "rl", "random")
-INK, INK2, MUTED, GRID, SURFACE = "#0b0b0b", "#52514e", "#8a8984", "#e4e3df", "#fcfcfb"
-BAND = "#ecebe7"  # neutral fill for the target intensity range
+INK = INK2 = MUTED = GRID = SURFACE = BAND = None
+SUFFIX = ""
 
-plt.rcParams.update({
-    "figure.facecolor": SURFACE, "axes.facecolor": SURFACE, "savefig.facecolor": SURFACE,
-    "font.family": "Calibri", "font.size": 10, "axes.titlesize": 11, "axes.titleweight": "bold",
-    "axes.titlelocation": "left", "axes.edgecolor": GRID, "axes.labelcolor": INK2,
-    "xtick.color": INK2, "ytick.color": INK2, "axes.grid": True, "grid.color": GRID,
-    "grid.linewidth": 0.8, "axes.spines.top": False, "axes.spines.right": False,
-    "axes.axisbelow": True, "legend.frameon": False, "lines.linewidth": 2,
-})
+
+def set_theme(name):
+    global INK, INK2, MUTED, GRID, SURFACE, BAND, SUFFIX
+    t = THEMES[name]
+    COLORS.update(t["colors"])
+    INK, INK2, MUTED, GRID, SURFACE, BAND = t["ink"], t["ink2"], t["muted"], t["grid"], t["surface"], t["band"]
+    SUFFIX = "" if name == "light" else f"_{name}"
+    plt.rcParams.update({
+        "figure.facecolor": SURFACE, "axes.facecolor": SURFACE, "savefig.facecolor": SURFACE,
+        "font.family": "Calibri", "font.size": 10, "axes.titlesize": 11, "axes.titleweight": "bold",
+        "axes.titlelocation": "left", "axes.edgecolor": GRID, "axes.labelcolor": INK2, "text.color": INK,
+        "axes.titlecolor": INK, "xtick.color": INK2, "ytick.color": INK2, "axes.grid": True, "grid.color": GRID,
+        "grid.linewidth": 0.8, "axes.spines.top": False, "axes.spines.right": False,
+        "axes.axisbelow": True, "legend.frameon": False, "legend.labelcolor": INK2, "lines.linewidth": 2,
+    })
+
+
+set_theme("light")
 
 
 def load_jsonl(path):
@@ -61,6 +79,7 @@ def rolling(v, w):
 
 def save(fig, name):
     OUT.mkdir(parents=True, exist_ok=True)
+    name = name.replace(".png", f"{SUFFIX}.png")
     fig.savefig(OUT / name, dpi=200, bbox_inches="tight")
     plt.close(fig)
     print(f"  wrote {name}")
@@ -240,25 +259,67 @@ def fig_eval(rows, traces):
         fig.tight_layout()
         save(fig, "eval_intensity_traces.png")
 
+    fig_policy_by_zone(traces)
+
+
+def fig_policy_by_zone(traces):
+    """What the trained policy chooses, grouped by the intensity just before the decision."""
+    zones = (("Too calm", lambda i: i < dl.TARGET_LOW),
+             ("In range", lambda i: dl.TARGET_LOW <= i <= dl.TARGET_HIGH),
+             ("Too intense", lambda i: i > dl.TARGET_HIGH))
+    acts = {z: [] for z, _ in zones}
+    for t in traces:
+        if t["condition"] != "rl":
+            continue
+        tt = t["trace"]
+        for prev, cur in zip(tt, tt[1:]):
+            for z, test in zones:
+                if test(prev["intensity"]):
+                    acts[z].append(cur["action"])
+    if not any(acts.values()):
+        return
+    panels = (
+        ("Chose the highest special infected level (%)", lambda a: 100 * np.mean([x[0] == 4 for x in a]), "{:.0f}%"),
+        ("Mean common infected level (0 to 3)", lambda a: np.mean([x[1] for x in a]), "{:.1f}"),
+        ("Chose a horde, Witch or Tank (%)", lambda a: 100 * np.mean([x[2] > 0 for x in a]), "{:.0f}%"),
+    )
+    fig, axes = plt.subplots(1, 3, figsize=(9, 2.9))
+    names = [z for z, _ in zones]
+    for ax, (title, fn, fmt) in zip(axes, panels):
+        vals = [fn(acts[z]) if acts[z] else 0 for z in names]
+        ax.bar(range(3), vals, width=0.62, color=COLORS["rl"], edgecolor=SURFACE, linewidth=2)
+        for x, v in enumerate(vals):
+            ax.text(x, v, fmt.format(v), ha="center", va="bottom", color=INK, fontsize=9)
+        ax.set_xticks(range(3), names, fontsize=9)
+        ax.set_title(title, fontsize=10)
+        ax.grid(axis="x", visible=False)
+        ax.set_ylim(0, max(vals) * 1.18 if max(vals) else 1)
+    fig.supxlabel("Intensity just before the decision", color=INK2, fontsize=9.5)
+    fig.tight_layout()
+    save(fig, "eval_policy_by_zone.png")
+
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--window", type=int, default=25, help="rolling-average window in episodes")
     ap.add_argument("--tb-run", default="MaskablePPO_5", help="TensorBoard run folder of the final training run")
+    ap.add_argument("--themes", default="light,dark", help="comma-separated: light (report/web), dark (slides)")
     args = ap.parse_args()
 
-    print("Training figures:")
     rows = final_run(load_jsonl(ROOT / "models" / "episodes.jsonl"))
-    if rows:
-        print(f"  final run: {len(rows)} episodes, {rows[-1]['timestep']} steps")
-        fig_training(rows, args.window)
     tb = ROOT / "ppo_l4d2_tensorboard" / args.tb_run
-    if tb.is_dir():
-        fig_ppo_diagnostics(tb)
-    fig_reward()
-
-    print("Evaluation figures:")
-    fig_eval(load_jsonl(ROOT / "eval" / "episodes.jsonl"), load_jsonl(ROOT / "eval" / "traces.jsonl"))
+    ev, tr = load_jsonl(ROOT / "eval" / "episodes.jsonl"), load_jsonl(ROOT / "eval" / "traces.jsonl")
+    for theme in args.themes.split(","):
+        set_theme(theme.strip())
+        print(f"[{theme}] Training figures:")
+        if rows:
+            print(f"  final run: {len(rows)} episodes, {rows[-1]['timestep']} steps")
+            fig_training(rows, args.window)
+        if tb.is_dir():
+            fig_ppo_diagnostics(tb)
+        fig_reward()
+        print(f"[{theme}] Evaluation figures:")
+        fig_eval(ev, tr)
 
 
 if __name__ == "__main__":

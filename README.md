@@ -128,9 +128,21 @@ Final training run: 433 episodes, 40,448 steps on `c2m1_highway`, about 8 hours 
 - Mean episode return rose from 91.8 (first 5k steps) to 96.3 (last 5k steps).
 - Time spent in the target intensity range rose from 58% to 67%, mostly by cutting time spent "too calm".
 - The value function's explained variance went from about 0 to 0.97.
-- The learned policy relies almost entirely on hordes (about 12 per episode). It never chose a Tank, and chose Witches only 9 times in 433 episodes.
 
-Evaluation against the stock Director: see `eval/summary.txt` and the final report.
+Evaluation: 30 runs per condition on `c2m1_highway`, run in rotation, mean with 95% bootstrap confidence interval (`eval/summary.txt`).
+
+| Metric (per run) | Stock Director | RL Director | Random policy |
+|---|---|---|---|
+| Time in target intensity range | 47% [43, 52] | **72% [70, 75]** | 55% [51, 59] |
+| Time too calm | 50% | 20% | 41% |
+| Time too intense | 2.7% | 8.0% | 3.8% |
+| Team damage | 128 | 300 | 216 |
+| Incaps / deaths | 0.47 / 0.03 | 0.67 / 0.23 | 0.47 / 0.13 |
+| Map completed | 100% | 100% | 100% |
+
+- RL vs stock and RL vs random on time in range: p < 0.001 (permutation test). Incaps and deaths were not significantly different from the stock Director.
+- The policy raises pressure when the game is calm (highest special infected level 89% of the time) and backs off when it is too intense (14%). Its main weakness is calling hordes when intensity is already high.
+- During training the sampled policy triggered about 12 hordes per episode, but so does the random policy. The deterministic policy uses about 5 hordes and 1 Witch per run and never chooses a Tank.
 
 ## Limitations
 
