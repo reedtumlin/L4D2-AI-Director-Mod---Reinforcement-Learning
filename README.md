@@ -6,7 +6,7 @@ This project replaces the pacing decisions of Left 4 Dead 2's AI Director with a
 
 All training and testing happen in the real game, on a dedicated server running at 8x speed with four Left 4 Bots 2 survivor bots.
 
-- Project website: https://reedtumlin.github.io/L4D2-AI-Director-Mod---Reinforcement-Learning/
+- Project website: https://docs.google.com/document/d/1AB58B9KojCFwUnmaHMy0G8yUR1eJXYe2qc_Tyj7MEVI/edit?tab=t.0
 - Final report (PDF): linked from the website
 - Presentation video: linked from the website
 
